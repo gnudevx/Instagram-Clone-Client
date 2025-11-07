@@ -1,0 +1,59 @@
+/* OptionModal.module.css */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10000;
+}
+
+.modal {
+  background-color: white;
+  border-radius: 20px;
+  width: 440px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Modal Header */
+.modalHeader {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.closeButton {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Option list styling */
+.optionList {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  text-align: center; /* Center the text */
+}
+
+.optionList li {
+  padding: 10px;
+  cursor: pointer;
+  border-bottom: 1px solid #ddd;
+  font-weight: normal; /* Default font weight */
+}
+
+/* Highlighted options */
+.optionList li:hover {
+  background-color: #f1f1f1;
+}
+
+.optionList .highlight {
+  color: red; /* Red color for "Báo cáo" and "Bỏ theo dõi" */
+  font-weight: bold; /* Bold text */
+}

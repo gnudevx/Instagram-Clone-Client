@@ -1,0 +1,245 @@
+/* Main Container */
+.create-post-form__right-panel {
+  width: 339px;
+  height: 743px;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  color: #262626;
+
+  overflow-y: scroll;
+  overflow-x: hidden;
+
+  scrollbar-width: 15px;
+  scrollbar-color: #dbdbdb #ffffff; /* scroll thumb, scroll track */
+}
+
+/* For Webkit (Chrome, Safari, Edge) */
+.create-post-form__right-panel::-webkit-scrollbar {
+  width: 15px;
+}
+
+.create-post-form__right-panel::-webkit-scrollbar-track {
+  background: #ffffff;
+}
+
+.create-post-form__right-panel::-webkit-scrollbar-thumb {
+  background-color: #dbdbdb;
+  border-radius: 4px;
+}
+
+/* User Info Section */
+.create-post-form__user-info {
+  display: flex;
+  align-items: center;
+  margin: 0 16px;
+  height: 60px;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.create-post-form__user-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  margin-right: 8px;
+  object-fit: cover;
+}
+
+/* Caption Textarea */
+.create-post-form__caption-textarea {
+  resize: none;
+  border: none;
+  outline: none;
+  width: 100%;
+  height: 161px;
+  padding: 0 16px;
+  box-sizing: border-box;
+  line-height: 1.5;
+  flex-shrink: 0;
+  display: flex;
+}
+
+/* Character Counter */
+.create-post-form__char-counter {
+  font-size: 12px;
+  height: 44px;
+  text-align: right;
+  color: #8e8e8e;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 12px;
+  border-bottom: 1px solid rgb(219, 219, 219);
+    flex-shrink: 0;
+}
+
+/* Input Lines (Location, Collaborators) */
+/* Input Wrapper */
+.create-post-form__input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 0 8px;
+  height: 44px;
+  flex-shrink: 0;
+}
+
+/* Icon Inside Input */
+.create-post-form__input-icon {
+  /* position: absolute; */
+  right: 0;
+  height: 16px;
+  width: 16px;
+  margin-left: 4px;
+  color: black;
+  pointer-events: none;
+}
+
+/* Input Field */
+.create-post-form__input-line {
+  border: none;
+  padding: 4px 9px; /* left padding for icon */
+  font-size: 16px;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+  color: #262626;
+}
+
+.create-post-form__input-line::placeholder {
+  color: #8e8e8e;
+}
+
+/* Share to Section */
+.create-post-form__share-section {
+  border-top: 1px solid #dbdbdb;
+  padding-top: 16px;
+  margin-top: 8px;
+}
+
+.create-post-form__share-heading {
+  font-weight: 600;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.create-post-form__share-option {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  cursor: pointer;
+  border-bottom: 1px solid #efefef;
+}
+
+.create-post-form__share-option:last-child {
+  border-bottom: none;
+}
+
+.create-post-form__share-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  font-size: 14px;
+  color: #262626;
+  cursor: pointer;
+}
+
+/* Toggle Switch Styling */
+.create-post-form__toggle-track {
+  position: relative;
+  display: inline-flex;
+  height: 20px;
+  width: 36px;
+  border-radius: 10px;
+  background-color: #dbdbdb;
+  transition: background-color 0.2s ease-in-out;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.create-post-form__toggle-track--checked {
+  background-color: #0095f6;
+}
+
+.create-post-form__toggle-handle {
+  pointer-events: none;
+  display: inline-block;
+  height: 16px;
+  width: 16px;
+  border-radius: 50%;
+  background-color: #fff;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: transform 0.2s ease-in-out;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.create-post-form__toggle-handle--checked {
+  transform: translateX(16px);
+}
+
+/* Details Sections (Accessibility, Advanced Settings) */
+.create-post-form__details {
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.create-post-form__details-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  list-style: none;
+  padding: 14px 16px;
+  outline: none;
+  height: 44px;
+  font-weight: 800;
+
+  font-size: 16px;
+}
+
+.create-post-form__details-summary::-webkit-details-marker {
+  display: none;
+}
+
+.create-post-form__details-summary::after {
+  content: '>';
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #8e8e8e;
+  transform: rotate(90deg);
+  transition: transform 0.2s ease-in-out;
+  margin-left: 8px;
+}
+
+.create-post-form__details[open] .create-post-form__details-summary::after {
+  transform: rotate(-90deg);
+}
+
+.create-post-form__details-content {
+  padding: 0 16px;
+  color: #8e8e8e;
+  text-align: start;
+  font-size: 12px;
+}
+
+.create-post-form__details-content p {
+  margin-bottom: 0; /* Xóa margin-bottom mặc định của paragraph nếu không cần */
+  line-height: 1.5;
+  padding: 12px 0;
+}
+
+.create-post-form__details-content h3 {
+  font-size: 16px;
+  font-weight: 400; /* Không in đậm */
+  margin-top: 0;
+  margin-bottom: 0;
+  color: #000;
+}
+

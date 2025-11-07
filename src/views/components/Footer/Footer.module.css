@@ -1,0 +1,47 @@
+.footer {
+  padding: 20px 0;
+  text-align: center;
+  font-size: var(--fs-sm); /* Kích thước chữ nhỏ */
+  color: gray;
+  background-color: var(--color-bg); /* Màu nền */
+  position: relative;
+  bottom: 0;
+}
+
+.footer__links {
+  display: flex;
+  flex-wrap: wrap; /* Cho phép xuống dòng nếu quá dài */
+  justify-content: center;
+  gap: 10px 15px; /* Khoảng cách giữa các liên kết */
+  margin-bottom: 15px;
+}
+
+.footer__link {
+  text-decoration: none;
+  color: gray;
+  transition: color 0.2s ease-in-out;
+}
+
+.footer__link:hover {
+  color: var(--color-primary); /* Màu khi hover */
+  text-decoration: underline;
+}
+
+.footer__bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.footer__language {
+  background: transparent;
+  border: none;
+  color: gray;
+  font-size: var(--fs-sm);
+  cursor: pointer;
+}
+
+.footer__copyright {
+  color: gray;
+}

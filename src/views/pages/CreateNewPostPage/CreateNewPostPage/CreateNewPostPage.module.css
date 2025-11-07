@@ -1,0 +1,14 @@
+
+.create-post-select-wrapper{
+    height: 100%;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.create-post-select-wrapper.dragging {
+  border: 2px dashed #999;
+  background-color: #f9f9f9;
+}
+

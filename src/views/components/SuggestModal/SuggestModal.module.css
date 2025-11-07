@@ -1,0 +1,137 @@
+.suggestModal {
+  padding: 16px 0;
+  margin-top: 20px;
+  background-color: white;
+  max-width: 470px;
+  max-height: 216px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  overflow: hidden; /* Ẩn phần tràn khi dùng translateX */
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 12px;
+  margin-bottom: 12px;
+}
+
+
+.header h3,
+.seeAll {
+  white-space: nowrap;
+}
+
+
+.seeAll {
+  font-size: 15px;
+  color: #0095f6;
+  text-decoration: none;
+  text-align: right;
+  font-weight: 500;
+}
+
+/* Scroll Container with slide animation */
+.scrollContainer {
+  display: flex;
+  gap: 12px;
+  padding: 0 12px;
+  transition: transform 0.4s ease-in-out;
+  will-change: transform;
+}
+
+/* Suggestion card style */
+.suggestionCard {
+  flex: 0 0 auto;
+  width: 160px;
+  padding: 12px;
+  margin: 0 3px;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  text-align: center;
+  background-color: #fff;
+  position: relative;
+}
+
+/* Avatar */
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+/* Username */
+.username {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Description */
+.description {
+  font-size: 12px;
+  color: #8e8e8e;
+  margin: 4px 0 8px 0;
+}
+
+/* Follow Button */
+.followBtn {
+  background-color: #0095f6;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* Close Button */
+.closeBtn {
+  position: absolute;
+  top: 4px;
+  right: 6px;
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  color: #999;
+  cursor: pointer;
+}
+
+.navBtn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #6d6b6b;         /* nền đen */
+  color: white;                    /* mũi tên trắng */
+  border: none;
+  font-size: 18px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;             /* khung tròn */
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  opacity: 0.8;
+  transition: background-color 0.2s, opacity 0.2s;
+}
+
+.navBtn:hover {
+  background-color: #222;
+  opacity: 1;
+}
+
+.navBtn.left {
+  left: 6px;
+}
+
+.navBtn.right {
+  right: 6px;
+}

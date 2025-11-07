@@ -1,0 +1,84 @@
+.more-option {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.more-option label {
+  display: block;
+  width: 100%;
+}
+.more-option__settings,
+.more-option__threads {
+  width: 100%;
+  padding: 8px 20px 8px 10px;
+  position: relative;
+}
+
+.more-option__threads {
+  border-bottom: 8px solid #dbdbdb4d;
+  border-top: 8px solid #dbdbdb4d;
+}
+.more-option__threads:hover .more-option__threads--icon {
+  visibility: inherit;
+}
+.more-option__threads--icon {
+  position: absolute;
+  top: 35%;
+  right: 10%;
+  visibility: hidden;
+  opacity: 0.5;
+  pointer-events: none;
+}
+.more-option__settings {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.more-option__switch {
+  width: 100%;
+  padding: 8px 20px 8px 10px;
+}
+.more-option__logout {
+  width: 100%;
+  padding: 0 20px 8px 10px;
+}
+
+.more-option__switch > div,
+.more-option__logout > div {
+  padding: 8px;
+}
+.more-option__switch span,
+.more-option__logout span {
+  display: none !important;
+}
+
+.hidden {
+  display: none;
+}
+
+.more-option__level2-header {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 8px 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.grid-icon__left {
+  justify-self: start;
+  cursor: pointer;
+}
+.grid-icon__right {
+  justify-self: end;
+}
+
+.grid-icon__right svg {
+  display: flex;
+}
+
+.grid-title {
+  justify-self: center;
+  font-weight: var(--fw-bold); /* hoặc 600 */
+}

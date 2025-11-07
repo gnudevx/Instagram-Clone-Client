@@ -1,0 +1,64 @@
+.create-post-preview-layout {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+.image-preview-container {
+  flex: 1; /* Cho phép nó chiếm phần không gian còn lại */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #000;
+  position: relative; /* Bắt buộc để định vị các nút điều hướng */
+  overflow: hidden; /* Giấu các phần của ảnh nếu nó quá lớn */
+}
+
+.preview-image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain; /* Hiển thị toàn bộ ảnh đã cắt */
+}
+
+.create-post-preview-right {
+  width: 350px; /* Chiều rộng cố định cho panel bên phải */
+  flex-shrink: 0; /* Ngăn panel này bị co lại */
+  border-left: 1px solid #dbdbdb;
+  /* Các style khác cho form panel... */
+  overflow-x: hidden;
+}
+
+/* --- STYLE CHO NÚT ĐIỀU HƯỚNG SLIDER --- */
+
+.navButton {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(26, 26, 26, 0.7);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  font-size: 24px;
+  line-height: 32px;
+  text-align: center;
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s;
+}
+
+.navButton:hover {
+  opacity: 0.8;
+}
+
+.navButton.left {
+  left: 15px;
+}
+
+.navButton.right {
+  right: 15px;
+}

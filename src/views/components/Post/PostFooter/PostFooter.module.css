@@ -1,0 +1,135 @@
+.home-page__comment-box {
+  display: flex;
+  align-items: center;
+  border-top: 1px solid var(--color-border);
+  padding: 12px 0;
+  position: relative;
+}
+.home-page__sample-comment {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+  font-size: var(--fs-base);
+  color: var(--color-primary);
+  font-family: var(--font-body);
+}
+
+.mini-heart-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+}
+
+.mini-heart-button:hover {
+  opacity: 0.8;
+}
+
+.home-page__comment-input {
+  flex: 1;
+  border: none;
+  font-size: var(--fs-base);
+  outline: none;
+  color: var(--color-primary);
+  padding-right: 30px;
+  font-family: var(--font-body);
+}
+
+.home-page__comment-input::placeholder {
+  color: var(--color-secondary);
+}
+.home-page__emoji-icon {
+  font-size: var(--fs-lg);
+  color: var(--color-secondary);
+  cursor: pointer;
+  margin-left: 8px;
+}
+.home-page__view-comments {
+  color: var(--color-secondary);
+  font-size: var(--fs-base);
+  cursor: pointer;
+  margin-bottom: 4px;
+  font-family: var(--font-body);
+}
+.home-page__view-comments:hover {
+  text-decoration: underline;
+}
+.home-page__caption {
+  margin-top: 10px;
+  margin-bottom: 6px;
+  font-size: var(--fs-base);
+  font-family: var(--font-body);
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1; /* 👈 Chỉ hiện 1 dòng */;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: normal; /* 👈 Tránh ảnh hưởng xuống dòng sớm */
+  position: relative;
+  max-height: 1.4em;
+  transition: all 0.3s ease;
+}
+
+.home-page__caption.expanded {
+  -webkit-line-clamp: unset;
+  -webkit-box-orient: unset;
+  max-height: unset;
+  overflow: visible;
+  white-space: pre-wrap; /* 👈 Cho xuống dòng khi có \n */
+}
+
+
+.home-page__view-all {
+  font-size: var(--fs-base);
+  color: #888; /* Grey color for "View All" */
+  cursor: pointer;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  padding: 0 10px;
+  background-color: #fff;
+}
+
+.home-page__view-all:hover {
+  color: #555; /* Darker grey when hovered */
+}
+
+
+
+.home-page__post-footer {
+  padding-top: 10px;
+  font-size: var(--fs-base);
+  font-family: var(--font-body);
+}
+.home-page__icon-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--fs-lg);
+  margin-bottom: 8px;
+}
+.home-page__icon-group {
+  display: flex;
+  gap: 16px;
+}
+.icon-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 24px;
+  color: var(--color-primary);
+  padding: 8px;
+}
+.icon-button:hover {
+  color:  #d4d4d4
+}
+.author-link {
+  font-weight: bold;
+  color: #000; 
+  text-decoration: none;
+}

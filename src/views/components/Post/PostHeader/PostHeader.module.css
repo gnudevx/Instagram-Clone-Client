@@ -1,0 +1,75 @@
+.home-page__post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.home-page__user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+.home-page__avatar-ring{
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  padding: 2px;
+}
+.home-page__avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: white;
+  padding: 1px;
+  object-fit: cover;
+}
+.home-page__user-meta {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+}
+.home-page__username {
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-base);
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+}
+
+.home-page__time {
+  color: var(--color-secondary);
+  font-size: var(--fs-sm);
+  font-family: var(--font-body);
+}
+.home-page__post-options {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-bold);
+  cursor: pointer;
+  user-select: none;
+  line-height: 1;
+  padding: 0; /* Remove default padding */
+  display: flex;
+  align-items: center; /* Align the icon properly */
+  justify-content: center; /* Ensure the icon is centered */
+}
+
+.home-page__post-options button {
+  background: none; /* Remove default button background */
+  border: none; /* Remove default button border */
+  font-size: var(--fs-lg); /* Ensure the font size matches the rest */
+  color: var(--color-primary); /* Optional: Change color to match theme */
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-page__post-options button:hover {
+  opacity: 0.8; /* Optional: Add a hover effect */
+}

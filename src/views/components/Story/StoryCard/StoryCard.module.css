@@ -1,0 +1,67 @@
+.card {
+  position: relative;
+  width: 140px;
+  height: 200px;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  background: black;
+  flex-shrink: 0;
+  opacity: 0.6;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.card:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
+
+.active {
+  opacity: 1;
+}
+
+.preview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Căn giữa avatar + username */
+.userInfo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column; /* Avatar trên, username dưới */
+  align-items: center;
+  gap: 6px;
+  color: white;
+  text-align: center;
+}
+
+/* Ring gradient giống PostHeader nhưng thu nhỏ */
+.avatarRing {
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px; /* Tùy chỉnh vừa StoryCard */
+  height: 48px;
+  padding: 2px;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: white;
+  padding: 1px;
+  object-fit: cover;
+}
+
+.username {
+  font-size: 12px;
+  font-weight: bold;
+}

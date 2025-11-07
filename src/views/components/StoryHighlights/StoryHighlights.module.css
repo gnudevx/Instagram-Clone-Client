@@ -1,0 +1,200 @@
+.profileStory {
+  display: flex;
+  width: 100%;
+  height: 130px;
+  align-items: flex-start;
+  gap: 17px;
+  margin-bottom: 44px; /* Khoảng cách với tabs */
+  position: relative;
+}
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+/* Block: stories-highlights-container */
+.stories-highlights-container {
+  display: flex;
+  height: 100%;
+  gap: 17px; /* Khoảng cách giữa các story item */
+  padding: 0 0 2px 29px;
+  background-color: #fff; /* Nền trắng */
+  /* justify-content: center; Căn giữa các item */
+  overflow: hidden; /* Cho phép cuộn ngang */
+  align-items: start;
+  position: relative;
+
+}
+
+/* Block: story-highlight */
+.story-highlight {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex-shrink: 0;
+  width: 115px; /* Chiều rộng tổng thể của mỗi story item */
+}
+
+/* Element: story-highlight__border */
+.story-highlight__border {
+  width: 87px; /* Kích thước của khung tròn bên ngoài (ảnh + viền) */
+  height: 87px;
+  border-radius: 50%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  margin-bottom: 8px; /* Khoảng cách giữa ảnh và caption */
+  flex-shrink: 0;
+}
+
+/* Modifier: story-highlight__border--gradient */
+.story-highlight__border--gradient {
+  content: '';
+  position: relative;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #ffdd00, #ff007f, #b300ff); /* Vàng -> Hồng -> Tím */
+}
+
+/* Modifier: story-highlight__border--no-gradient */
+.story-highlight__border--no-gradient {
+  border: 1px solid rgb(199, 199, 199); /* Viền xám đơn giản */
+  box-sizing: border-box; /* Đảm bảo border không làm tăng kích thước total */
+}
+/* Element: story-highlight__content */
+.story-highlight__content {
+  width: 95%; /* Kích thước phần nền bên trong (để tạo khoảng trống cho viền) */
+  height: 95%;
+  background-color: rgb(245, 245, 245); /* Màu nền của hình tròn bên trong */
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border: 3px solid white;
+}
+.story-highlight__border--no-gradient .story-highlight__content {
+  border: 1px solid white;
+}
+/* Element: story-highlight__avatar */
+.story-highlight__avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* Element: story-highlight__caption */
+.story-highlight__caption {
+  font-size: 16px;
+  color: #333;
+  margin-top: 5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 95%;
+}
+
+/* --- THÊM STYLE CHO NÚT CUỘN --- */
+.scroll-button {
+  position: absolute;
+  top: 50%; /* Căn giữa theo chiều dọc */
+  transform: translateY(-50%); /* Dịch chuyển lên trên để căn giữa hoàn hảo */
+  width: 40px; /* Kích thước nút */
+  height: 40px;
+  border-radius: 50%; /* Hình tròn */
+  background-color: rgba(0, 0, 0, 0.4); /* Nền xám trong suốt */
+  color: white; /* Màu mũi tên */
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px; /* Kích thước icon */
+  z-index: 10; /* Đảm bảo nút nằm trên các story */
+  transition: background-color 0.2s ease-in-out; /* Hiệu ứng hover */
+}
+
+.scroll-button:hover {
+  background-color: rgba(0, 0, 0, 0.6); /* Đậm hơn khi hover */
+}
+
+.scroll-button--left {
+  left: 0; /* Nút trái nằm ở bên trái */
+  /* Để nó nằm ngoài padding của profileStory nếu có padding */
+  /* Ví dụ: left: -20px; nếu profileStory có padding-left: 20px; */
+}
+
+.scroll-button--right {
+  right: 0; /* Nút phải nằm ở bên phải */
+  /* Ví dụ: right: -20px; */
+}
+
+/* Ẩn nút cuộn trên màn hình nhỏ nếu không cần thiết */
+@media (max-width: 768px) {
+  .scroll-button {
+    display: none; /* Ẩn nút cuộn trên màn hình điện thoại */
+  }
+}
+button {
+  border: none;
+  background: none;
+}
+.highlight-modal {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+.highlight-modal__title {
+  text-align: center;
+  border-bottom: 1px solid #ccc;
+  height: 40px;
+}
+.highlight-modal__titleText {
+  margin-top: 4px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+}
+.highlight-modal__titleIcon {
+  position: absolute;
+  top: 6px;
+  right: 4px;
+  font-size: 18px;
+  font-weight: 600;
+}
+.highlight-modal__input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-top: 12px;
+  outline: none;
+  margin: 20px 20px;
+}
+
+.highlight-modal__input::placeholder {
+  color: #aaa;
+}
+
+.highlight-modal__next-button {
+  margin-top: auto;
+  padding: 12px 0;
+  background: transparent;
+  border: none;
+  border-top: 1px solid #ccc;
+  font-weight: bold;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.highlight-modal__next-button:hover {
+  background-color: #f7f7f7;
+}

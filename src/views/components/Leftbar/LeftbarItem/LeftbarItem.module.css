@@ -1,0 +1,52 @@
+.menu-item {
+  display: flex;
+  align-items: center;
+  font-size: clamp(0.9rem, 1.1vw, 1.3rem);
+  border-radius: 10px;
+  cursor: pointer;
+  gap: 12px;
+  color: #444;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    gap 0.3s ease;
+  width: 100%;
+}
+
+/* Hover effect for menu items */
+.menu-item:hover {
+  background-color: #eeecec;
+}
+
+/* Icon luôn hiển thị */
+.menu-item .icon {
+  display: flex;
+  align-items: center;
+  font-size: 24px;
+  color: #555;
+  transition: color 0.3s ease;
+  padding: 10px;
+}
+
+/* Label mặc định */
+.label {
+  white-space: nowrap;
+  overflow: hidden;
+  opacity: 1;
+  transform: translateX(0);
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease,
+    width 0.3s ease;
+  cursor: pointer;
+}
+
+/* Active item: đậm chữ + màu khác */
+.active {
+  font-weight: var(--fw-bold);
+  color: black;
+}
+.toggleIcon {
+  border: 1px solid rgb(224, 221, 221);
+  border-radius: 8px;
+}

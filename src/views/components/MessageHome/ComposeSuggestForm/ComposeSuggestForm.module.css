@@ -1,0 +1,205 @@
+/* content compose Form*/
+
+.compose-form {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 0;
+    padding: 0;
+    /* Bỏ padding trong form chính */
+    gap: 10px;
+}
+
+/* ----- VÙNG PHẦN TO ----- */
+.compose-form__to {
+    display: flex;
+    align-items: center;
+    padding: 10px 16px 6px;
+    gap: 8px;
+
+    background-color: transparent;
+    /* tiệp nền */
+    border-bottom: 1px solid #eaeaea;
+    /* ✅ gạch ngăn cách mờ dưới */
+}
+
+.compose-form__label {
+    color: #060606;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.compose-form__input {
+    flex: 1;
+    padding: 6px 8px;
+    background-color: transparent;
+    color: rgb(194, 184, 184);
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.compose-form__name {
+    font-size: 13px;
+    font-weight: 600;
+    color: #2c2929;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    /* hiển thị dấu ... khi quá dài */
+}
+
+/* ----- LABEL Suggested ----- */
+.compose-form__suggested-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #090909;
+    padding: 0 16px;
+}
+
+/* ----- DANH SÁCH NGƯỜI DÙNG ----- */
+.compose-form__suggested-list {
+    flex: 1;
+    overflow-y: auto;
+    padding: 0;
+    margin: 0;
+    scrollbar-width: inherit;
+    scrollbar-color: #c9c7c7 transparent;
+}
+
+/* thêm danh sách người dùng vào input:*/
+.compose-form__chips-wrapper {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    flex: 1;
+}
+
+.compose-form__chip {
+    background-color: #8288b3e5;
+    color: #2649a0;
+    border-radius: 999px;
+    padding: 4px 10px;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.compose-form__chip-remove {
+    background: none;
+    border: none;
+    color: #b4b6e9;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+.compose-form__chip-remove:hover {
+    color: rgb(157, 146, 146);
+}
+
+/* KHỐI USER */
+.compose-form__user {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 6px;
+    padding: 8px 16px;
+    transition: background-color 0.2s;
+    margin-bottom: 6px;
+    /* ✅ thêm khoảng cách giữa các user */
+}
+
+/* Khi được chọn (background trắng) */
+.compose-form__user:hover {
+    background-color: #b3adad;
+}
+
+.compose-form__user-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.compose-form__avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* CHECKBOX kiểu Instagram */
+.compose-form__checkbox-wrapper {
+    position: relative;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.compose-form__checkbox {
+    appearance: none;
+    width: 25px;
+    height: 24px;
+    border-radius: 50%;
+    border: 2px solid #aaa;
+    background-color: transparent;
+    position: relative;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.compose-form__checkbox:checked {
+    background-color: rgb(36, 34, 34);
+}
+
+
+.compose-form__checkbox:checked::after {
+    content: "";
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.compose-form__check-icon {
+    position: absolute;
+    color: rgb(180, 174, 174);
+    width: 14px;
+    height: 14px;
+    pointer-events: none;
+}
+
+/* ----- NÚT CHAT PHÍA DƯỚI ----- */
+.compose-form__footer {
+    padding: 12px 16px;
+    border-top: 1px solid #eaeaea;
+    border-radius: 0 0 12px 12px
+}
+
+.compose-form__submit {
+    width: 100%;
+    background-color: #4d4afdec;
+    color: white;
+    padding: 10px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.compose-form__submit:hover {
+    background-color: #221fbf;
+}

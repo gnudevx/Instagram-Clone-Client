@@ -1,0 +1,117 @@
+.storyFooter {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  right: 16px;
+  background-color: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-radius: 999px;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 3;
+  gap: 12px;
+}
+
+.footerIcons {
+  display: flex;
+  gap: 12px;
+}
+
+.footerIcon {
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.liked {
+  color: red;
+  fill: red;
+}
+
+.footerInput {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+  font-size: 14px;
+  padding: 6px 8px;
+  margin: 0;
+}
+.myStoryFooter {
+  border: none;
+}
+
+/* Modal overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+/* Modal box */
+.modal {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  width: 300px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.viewerList {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 12px 0;
+}
+
+.viewerItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.viewerItem img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+.closeBtn {
+  width: 100%;
+  padding: 8px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.closeBtn:hover {
+  background: #0056b3;
+}
+
+
+.viewInfo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.footerInput::placeholder {
+  color: white;
+  opacity: 0.8;
+}

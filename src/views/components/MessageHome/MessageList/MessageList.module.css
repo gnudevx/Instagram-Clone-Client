@@ -1,0 +1,9 @@
+/* Message List */
+.message-popup__list {
+    flex: 1;
+    scrollbar-width: inherit;
+    /* Firefox */
+    scrollbar-color: #aba7a7 #8b8888;
+    overflow-y: auto;
+    min-height: 0;
+}

@@ -1,0 +1,11 @@
+.input-icon-left {
+    display: flex;
+    align-self: flex-end;
+    color: #010101;
+    cursor: pointer;
+}
+
+.input-icon-left svg {
+    cursor: pointer;
+    transition: opacity 0.2s;
+}

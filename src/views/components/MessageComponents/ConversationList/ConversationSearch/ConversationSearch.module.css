@@ -1,0 +1,63 @@
+.conversation-search {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 40px;
+    padding: 12px 12px;
+}
+
+.conversation-search__composing {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 8px;
+}
+
+.conversation-search__icon-back {
+    width: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    cursor: pointer;
+    color: #111;
+}
+
+.conversation-search__input-wrapper {
+    position: relative;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+}
+
+.conversation-search__icon-placeholder {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: #999;
+    pointer-events: none;
+    justify-content: center;
+    margin-right: 8px;
+    padding-top: 6px;
+}
+
+.conversation-search__icon {
+    font-size: 18px;
+}
+
+.conversation-search__input {
+    width: 100%;
+    border-radius: 8px;
+    background-color: #efefef;
+    font-size: 14px;
+    border: none;
+    outline: none;
+    padding: 8px 12px;
+    height: 40px;
+}
+
+/* .conversation-search__input--with-icon {
+    padding-left: 36px;
+} */

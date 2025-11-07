@@ -1,0 +1,53 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.container {
+  margin: 32px 39.5px 0 39.5px;
+  padding-bottom: 32px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.slide {
+  animation: slideInFromRight 0.5s ease forwards;
+}
+
+.auth-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+}
+
+.auth-page__left {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.auth-page__image {
+  aspect-ratio: 10/9;
+  object-fit: cover;
+  display: block;
+}
+
+.footer {
+  display: flex;
+  gap: 15px;
+  padding: 0 16px;
+  margin-bottom: 52px;
+}
+
+@keyframes slideInFromRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0.3;
+  }
+  to {
+    transform: translateX(0%);
+    opacity: 1;
+  }
+}

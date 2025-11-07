@@ -1,0 +1,68 @@
+.profileHeader {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin: 30px 0 59px 0;
+  height: 176px;
+}
+
+.profileHeader__avatar {
+  width: 33%;
+  aspect-ratio: 1 / 1;
+  max-height: 168px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.hasStory {
+  aspect-ratio: 1 / 1;
+  max-height: 168px;
+  max-width: 168px;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(45deg, #ffdd00, #ff007f, #b300ff);
+  border-radius: 50%;
+}
+.profileHeader__avatarImg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 150px;
+  max-height: 150px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid var(--color-border); /* Viền avatar */
+}
+
+.hasStory .profileHeader__avatarImg {
+  max-width: 162px;
+  max-height: 162px;
+  border: 6px solid white;
+}
+.noNewViewer {
+  background: rgb(199, 199, 199);
+}
+.profileHeader__note {
+  position: absolute;
+  top: 3px;
+  left: 50%;
+  width: auto;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  background-color: var(--color-bg);
+  padding: 8px;
+  border-radius: 14px;
+  font-size: var(--fs-sm);
+  color: gray;
+  filter: drop-shadow(rgba(0, 0, 0, 0.15) 0px 4px 12px);
+  cursor: pointer;
+}

@@ -1,0 +1,17 @@
+.storyMedia {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: black; /* nền đen nếu không đủ full */
+  z-index: 1;
+}
+
+.imageMedia {
+  object-fit: cover; /* ảnh fill khung */
+}
+
+.videoMedia {
+  object-fit: contain; /* video giữ tỉ lệ gốc */
+}

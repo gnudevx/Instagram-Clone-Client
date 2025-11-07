@@ -1,0 +1,5 @@
+.user-search-list {
+    padding: 8px 0;
+    max-height: 100%;
+    overflow-y: auto;
+}

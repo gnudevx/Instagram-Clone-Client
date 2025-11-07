@@ -1,0 +1,95 @@
+.createStory {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: black;
+}
+
+/* Khung chính của story */
+.storyFrame {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  height: 90vh; /* chỉ chiếm 80% chiều cao màn hình */
+  background: black;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Media */
+.storyMedia {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Header */
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.6), transparent);
+  z-index: 2;
+}
+
+.iconBtn {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.rightIcons {
+  display: flex;
+  gap: 14px;
+  color: white;
+}
+
+.footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 12px;
+  background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+  z-index: 2;
+  display: flex;
+  justify-content: center; /* căn giữa nút */
+}
+
+.addBtn {
+  width: 60%; /* chỉ 60% chiều rộng */
+  padding: 10px;
+  background: transparent;
+  color: white;
+  border: none; /* bỏ viền */
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.musicInfo {
+  position: absolute;
+  bottom: 80px;
+  left: 20px;
+  font-size: 14px;
+  color: white;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 4px 8px;
+  border-radius: 8px;
+}

@@ -1,0 +1,49 @@
+/* Floating Label */
+.auth-page__input-group {
+  position: relative;
+}
+
+.auth-page__input-group input {
+  width: 100%;
+  padding: 14px 12px 6px;
+  font-size: var(--fs-base);
+  border: 1px solid #dbdbdb;
+  border-radius: 4px;
+  background-color: #fafafa;
+  outline: none;
+}
+
+.auth-page__input-group label {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  color: #8e8e8e;
+  font-size: var(--fs-sm);
+  pointer-events: none;
+  transform: translateY(-50%);
+  transition: 0.2s ease all;
+  padding: 0 4px;
+}
+
+.auth-page__input-group input:focus + label,
+.auth-page__input-group input:not(:placeholder-shown) + label {
+  top: 6px;
+  font-size: calc(var(--fs-sm) - 2px);
+  font-weight: var(--fw-regular);
+  color: #262626;
+}
+
+.auth-page__error {
+  font-size: var(--fs-sm);
+  color: red;
+}
+
+.auth-page__showPassword {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-35%);
+  cursor: pointer;
+  font-size: 18px;
+  color: #888;
+}

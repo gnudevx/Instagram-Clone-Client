@@ -1,0 +1,230 @@
+div.note-modal-wrapper {
+  height: 60%;
+  width: 35%;
+  overflow: hidden;
+}
+
+/* in windows! */
+.note-modal__in-window {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  background-color: white;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  z-index: 10;
+  /* để nằm trên nội dung khác */
+  box-shadow: none;
+}
+
+.note-modal__header-fixed {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  width: 100%;
+  height: 70px;
+}
+
+.profileHeader__note {
+  position: absolute;
+  top: 3px;
+  left: 50%;
+  width: autoy;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  background-color: var(--color-bg);
+  padding: 8px;
+  border-radius: 14px;
+  font-size: var(--fs-sm);
+
+  color: rgb(155, 152, 152);
+  filter: drop-shadow(rgba(0, 0, 0, 0.15) 0px 4px 12px);
+}
+
+.profileHeader__avatarImg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 150px;
+  max-height: 150px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+
+  border: 1px solid var(--color-border);
+  /* Viền avatar */
+}
+
+.profileHeader__avatar {
+  width: 33%;
+  aspect-ratio: 1 / 1;
+  max-height: 168px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.note-modal {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  width: 100%;
+  height: 100%;
+}
+
+.note-modal__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  flex: 1;
+  padding: 16px;
+  border-bottom: 1px solid #ccc;
+}
+
+.note-modal__title {
+  flex: 1;
+  text-align: center;
+  font-weight: 600;
+  font-size: 20px;
+  color: #2c2c2c;
+}
+
+.note-modal__close {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.note-modal__submit {
+  background: none;
+  border: none;
+  color: #b7b7b7;
+  font-weight: 600;
+  cursor: not-allowed;
+}
+
+.note-modal__submit:not([disabled]) {
+  color: #0095f6;
+  /* Màu xanh active */
+  cursor: pointer;
+}
+
+.note-modal__submit:not([disabled]):hover {
+  opacity: 0.8;
+}
+
+.note-modal__body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex: 20;
+  padding: 16px;
+}
+
+.note-modal__body-content .profileHeader__note {
+  border: none;
+  padding: 0;
+  width: 230px;
+  display: flex;
+  background-color: transparent;
+  /* margin-left: 25px; */
+}
+.note-modal__textarea-wrapper {
+  max-height: 205px;
+  width: fit-content;
+  max-width: 230px;
+  margin: auto;
+  padding: 15px;
+  border-radius: 16px;
+  background-color: white;
+  filter: drop-shadow(rgba(0, 0, 0, 0.15) 0px 5px 49px);
+}
+.note-modal__textarea {
+  font-size: 20px;
+  line-height: 25px;
+
+  border: none;
+  outline: none;
+  resize: none;
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  width: fit-content;
+  max-width: 200px;
+
+  white-space: pre-wrap;
+  text-wrap: wrap;
+  /* word-break: break-word; */
+
+  max-height: 175px;
+  text-align: center;
+  color: black;
+}
+
+/* Hiển thị placeholder */
+.note-modal__textarea:empty::before {
+  content: attr(data-placeholder);
+  color: #aaa;
+  pointer-events: none;
+  display: inline-block;
+  white-space: nowrap;
+  text-align: start;
+}
+
+.char-count {
+  margin-top: 4px;
+  color: red;
+  font-size: 12px;
+}
+
+.note-modal__avatar-wrapper {
+  margin-top: 40px;
+  position: relative;
+}
+
+.note-modal__avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+}
+
+.note-modal__emoji {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -60px;
+  background: white;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 2px;
+  border-radius: 50%;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+.note-modal__shared-text {
+  font-size: 13px;
+  color: #666;
+  margin-top: 20%;
+}
+
+.note-modal__shared-text span {
+  font-weight: 600;
+  color: #2c2c2c;
+}

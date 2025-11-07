@@ -1,0 +1,47 @@
+/* Modal tạo bài viết */
+
+
+.create-post-modal__content {
+  flex: 1;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.create-post-modal__text {
+  font-size: 20px;
+  margin: 16px 0;
+  color: #262626;
+}
+
+.create-post-modal__button {
+  background-color: #0095f6;
+  color: white;
+  font-weight: 600;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.create-post-modal__button:hover {
+  background-color: #007cd1;
+}
+
+.create-post-modal__preview-wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fafafa;
+}
+
+.create-post-modal__preview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

@@ -1,0 +1,210 @@
+.create-post-crop-layout {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+.create-post-preview-layout {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+.create-post-preview-left {
+  flex: 1;
+  background-color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.create-post-preview-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.create-post-crop-layout.dragging {
+  background-color: #f9f9f9;
+  border: 2px dashed #999;
+}
+
+.nav-btn-left,
+.nav-btn-right {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  background: rgba(0, 0, 0, 0.4);
+  color: white;
+  border: none;
+  font-size: 28px;
+  padding: 6px 10px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.nav-btn-left {
+  left: 12px;
+}
+
+.nav-btn-right {
+  right: 12px;
+}
+.thumbnail-toggle-btn {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.cropperContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  user-select: none;
+}
+
+/* Khu vực hiển thị cropper */
+.cropperArea {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: white;
+}
+.customCropArea {
+  box-shadow: 0 0 0 9999px rgba(28, 28, 30, 0.15) !important; /* Ví dụ: màu đen mờ 80% */
+}
+/* Thanh điều khiển dưới cùng */
+.bottomControls {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  width: 100%;
+  padding: 0 20px;
+  display: flex;
+  /* Chỉ có 2 nhóm nút nên dùng space-between */
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+  box-sizing: border-box;
+  pointer-events: none; /* Cho phép click xuyên qua vùng trống */
+}
+
+.controlsGroup {
+  display: flex;
+  gap: 15px;
+  pointer-events: all; /* Kích hoạt lại pointer-events cho group */
+}
+
+.controlBtn {
+  background-color: rgba(30, 30, 30, 0.7);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.controlBtn:hover {
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+/* Panel chọn tỷ lệ */
+.aspectOptionsPanel {
+  position: absolute;
+  bottom: 75px; /* Vị trí phía trên các nút điều khiển */
+  left: 20px;
+  background-color: rgba(28, 28, 30, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 12px;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  z-index: 11;
+}
+
+.aspectOptionBtn {
+  background-color: transparent;
+  color: #f5f5f7;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+  text-align: left;
+}
+
+.aspectOptionBtn:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.aspectOptionBtn.active {
+  color: white;
+  background-color: #007aff;
+}
+
+/* Thanh trượt zoom */
+.zoomSliderContainer {
+  position: absolute;
+  bottom: 65px;
+  left: 30%;
+  transform: translateX(-50%);
+  width: 30%;
+  background-color: rgba(28, 28, 30, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 20px;
+  padding: 0 10px 10px 10px;
+  z-index: 11;
+  box-sizing: border-box;
+}
+
+.zoomSlider {
+  width: 100%;
+  -webkit-appearance: none;
+  appearance: none;
+  height: 2px;
+  background: #555;
+  outline: none;
+  border-radius: 2px;
+  margin: 0;
+}
+
+.zoomSlider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 15px;
+  height: 15px;
+  background: #fff;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.zoomSlider::-moz-range-thumb {
+  width: 15px;
+  height: 15px;
+  background: #fff;
+  cursor: pointer;
+  border-radius: 50%;
+  border: none;
+}

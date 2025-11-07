@@ -1,0 +1,58 @@
+.profileTrailerModal {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background-color: white;
+  color: black;
+  width: 366px;
+  padding: 16px 0;
+  border-radius: 8px;
+  box-shadow: 0 0 23px rgb(0, 0, 0, 0.2);
+}
+.profileTrailerModal__info {
+  margin: 0 20px;
+}
+.profileTrailerModal__statistics {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.profileTrailerModal__statistics-post,
+.profileTrailerModal__statistics-followers,
+.profileTrailerModal__statistics-following {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.profileTrailerModal__statistics-countPost,
+.profileTrailerModal__statistics-countFollower,
+.profileTrailerModal__statistics-countFollowing {
+  font-weight: var(--fw-bold);
+}
+.profileTrailerModal__statistics-titlePost,
+.profileTrailerModal__statistics-titleFollower,
+.profileTrailerModal__statistics-titleFollowing {
+  font-weight: var(--fw-regular);
+}
+.profileTrailerModal__posts {
+}
+.profileTrailerModal__follow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: white;
+  background-color: #0095f6;
+  border-radius: 8px;
+  padding: 6px 0;
+  margin: 0 15px;
+  cursor: pointer;
+}
+
+.profileTrailerModal__follow:hover {
+  background-color: #1877f2;
+}
+
+.profileTrailerModal__follow-icon {
+  display: inline-flex;
+}

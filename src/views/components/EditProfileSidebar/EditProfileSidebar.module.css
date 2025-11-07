@@ -1,0 +1,210 @@
+/* Sidebar.css */
+
+/* 1. Khung ngoài */
+.edit-profile__sidebar {
+    border: 1px solid var(--color-border);
+    width: 240px;
+    /* đúng width từ mẫu */
+    padding: 15px 0;
+    min-height: 100vh;
+    /* 31px top/bottom và 31px left */
+    border-right: 1px solid var(--color-border);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* đẩy footer xuống đáy */
+    box-sizing: border-box;
+}
+
+.edit-profile__text {
+    max-width: 120px;
+    margin-bottom: 200px;
+    font-size: var(--fs-sm);
+    font-weight: var(--fw-bold);
+    color: var(--color-primary);
+}
+
+.edit-profile__text-next {
+    max-width: 150px;
+    margin-top: 10px;
+    font-size: var(--fs-base);
+    color: var(--color-primary);
+}
+
+.edit-profile__sidebar-menu a {
+    display: block;
+    /* chiếm full chiều ngang */
+    width: 100%;
+    /* bằng với li */
+    padding: 15px 16px;
+    /* giống li cũ */
+    box-sizing: border-box;
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.edit-profile__sidebar-menu a:hover {
+    background-color: var(--color-hover, #f5f5f5);
+    font-weight: 500;
+    transform: translateX(2px);
+}
+
+.edit-profile__sidebar-menu a.active {
+    background-color: var(--color-hover, #f5f5f5);
+    font-weight: bold;
+    color: var(--color-primary);
+    border-bottom-right-radius: 12px;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    padding-left: 16px;
+    margin-left: 0;
+    display: block;
+    /* để chiếm full width như li */
+    position: relative;
+    /* cần cho ::before */
+}
+
+.edit-profile__sidebar-menu a.active::before {
+    content: "";
+    position: absolute;
+    left: 0px;
+    top: 6px;
+    bottom: 6px;
+    width: 3px;
+    border-radius: 4px;
+    background-color: black;
+}
+
+/* 2. Khối Meta (trên) */
+.edit-profile__sidebar-section {
+    padding-left: 31px;
+    padding-right: 16px;
+    padding-top: 2px;
+    padding-bottom: 20px;
+    /* khoảng cách nội bộ */
+    border-bottom: 1px solid var(--color-border);
+}
+
+.edit-profile__sidebar-section h3 {
+    font-family: var(--font-heading);
+    font-size: var(--fs-md);
+    font-weight: var(--fw-semibold);
+    margin: 0 0 4px 0;
+    color: var(--color-primary);
+}
+
+.edit-profile__sidebar-section p {
+    font-size: var(--fs-sm);
+    color: var(--color-footer-item);
+    margin: 0;
+    line-height: 1.4;
+}
+
+.edit-profile__sidebar-section a {
+    display: inline-block;
+    margin-top: 4px;
+    font-size: var(--fs-sm);
+    color: var(--color-accent);
+    text-decoration: none;
+}
+
+
+/* 3. Menu chính */
+.edit-profile__sidebar-menu {
+    flex: 1;
+    padding-left: 0px;
+    padding-right: 0px;
+    /* chiếm khoảng giữa */
+    margin: 0px;
+    /* tách với 2 khối trên/dưới */
+    list-style: none;
+}
+
+.edit-profile__sidebar-menu lai {
+    position: relative;
+    font-family: var(--font-body);
+    font-size: var(--fs-base);
+    line-height: 30px;
+    padding: 15px 16px;
+    color: var(--color-primary);
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    width: 236px;
+    /* Đảm bảo chiếm toàn bộ chiều ngang sidebar */
+    box-sizing: border-box;
+}
+
+.edit-profile__sidebar-menu a:hover {
+    background-color: var(--color-hover, #f5f5f5);
+    font-weight: 500;
+    transform: translateX(2px);
+}
+
+
+.edit-profile__sidebar-menu .edit-profile__link {
+    color: var(--color-accent);
+}
+
+/* 4. Khối Meta (dưới) */
+.edit-profile__meta-footer {
+    padding-left: 31px;
+    padding-right: 16px;
+    padding-top: 15px;
+    border-top: 1px solid var(--color-border);
+}
+
+.edit-profile__meta-footer h4 {
+    font-family: var(--font-heading);
+    font-size: var(--fs-md);
+    font-weight: var(--fw-semibold);
+    margin: 0 0 4px 0;
+    color: var(--color-primary);
+}
+
+.edit-profile__meta-footer p {
+    font-size: var(--fs-sm);
+    color: var(--color-primary);
+    margin: 0;
+}
+
+.sidebar__footer-text {
+    max-width: 170px;
+    padding-top: 10px;
+    font-size: var(--fs-sm);
+    color: var(--color-footer-item);
+    margin-top: 4px;
+}
+
+.sidebar__footer-title {
+    color: var(--color-accent);
+    font-size: var(--fs-md);
+    font-weight: var(--fw-bold);
+    text-decoration: none;
+}
+
+.edit-profile__meta-footer small {
+    display: block;
+    margin-top: 4px;
+    font-size: var(--fs-sm);
+    color: var(--color-footer-item);
+    line-height: 1.4;
+}
+
+.edit-profile__sidebar-item {
+    text-decoration: none;
+    padding: 10px;
+    color: #333;
+    cursor: pointer;
+}
+
+.active {
+    text-decoration: none;
+    font-weight: bold;
+    color: #0095f6;
+}
+
+.edit-profile__link {
+    padding: 10px;
+    color: #555;
+}

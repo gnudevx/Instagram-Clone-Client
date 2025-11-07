@@ -1,0 +1,28 @@
+.dropdown {
+    position: absolute;
+    max-width: calc(100vw - 16px);
+}
+
+.dropdownTop {
+    bottom: 100%;
+    left: 0;
+}
+
+.dropdownBottom {
+    top: 100%;
+    left: 0;
+}
+
+.customEmojiPicker {
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+    font-family: 'Segoe UI', sans-serif;
+    --epr-bg-color: #fff;
+    --epr-hover-bg-color: #f0f0f0;
+    --epr-search-input-bg-color: #f9f9f9;
+    --epr-border-color: #ddd;
+    --epr-category-label-bg-color: #f2f2f2;
+    --epr-highlight-color: #0095f6;
+    z-index: 99999;
+    /* Đảm bảo emoji picker luôn nổi trên các thành phần khác */
+}

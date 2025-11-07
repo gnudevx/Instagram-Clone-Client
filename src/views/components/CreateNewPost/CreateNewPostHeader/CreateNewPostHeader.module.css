@@ -1,0 +1,25 @@
+.createNewPostHeader__wrapper {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 15px;
+}
+.createNewPostHeader__back {
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+}
+.createNewPostHeader__content {
+  font-weight: var(--fw-semibold);
+  font-size: 18px;
+}
+.createNewPostHeader__next {
+  font-size: 16px;
+  color: #2536d0;
+  cursor: pointer;
+}
+
+.createNewPostHeader__next:hover {
+  text-decoration: underline;
+}

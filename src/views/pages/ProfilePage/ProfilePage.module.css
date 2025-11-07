@@ -1,0 +1,137 @@
+/* Base styles for the page layout */
+.container {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  padding: 0 20px;
+}
+
+/* Profile Header Section */
+.profileHeader {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin: 30px 0 59px 0;
+  height: 176px;
+}
+
+
+.profileHeader__info {
+  /* width: 67%; */
+  flex-grow: 1;
+}
+
+.profileHeader__topRow {
+  display: flex;
+  align-items: center;
+  height: 40px;
+  margin-bottom: 20px;
+  gap: 10px; /* Khoảng cách giữa username và nút */
+  position: relative;
+  top: 0;
+  right: 0;
+  flex-wrap: wrap;
+}
+
+.profileHeader__username {
+  font-size: var(--fs-lg);
+  font-weight: normal;
+  color: var(--color-primary);
+  margin-right: 20px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.profileHeader__button {
+  background-color: #efefef;
+  border: 0px solid var(--color-border);
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: var(--fs-base);
+  color: var(--color-primary);
+  transition: background-color 0.2s ease-in-out;
+}
+
+.profileHeader__button:hover {
+  background-color: #e6e6e6; /* Màu đậm hơn khi hover */
+}
+
+.profileHeader__moreBtn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: var(--color-primary);
+  margin-left: 10px; /* Khoảng cách với nút cuối */
+}
+
+.profileHeader__bio {
+  width: 100%;
+  margin-top: 15px;
+}
+
+.profileHeader__displayName {
+  font-size: var(--fs-base);
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: var(--color-primary);
+}
+
+.profileHeader__username--Small {
+  font-size: var(--fs-sm);
+  color: gray;
+}
+/* .profileStory {
+  display: flex;
+  width: 100%;
+  height: 130px;
+  align-items: start;
+  gap: 17px;
+  margin-left: 20px;
+  margin-bottom: 40px; /* Khoảng cách với tabs */
+/* } */
+/* .profileNewPost__icon {
+  font-size: 50px;
+  color: gray;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+  cursor: pointer;
+} */
+/* New Post Section */
+.profileNewPost {
+  display: flex;
+  flex-direction: column;
+  width: 80px;
+  align-items: center;
+}
+
+.profileNewPost__text {
+  font-weight: bold;
+  align-items: center;
+  color: var(--color-primary);
+}
+
+/* Post Content Area - Will be populated by EmptyPostsMessage for now */
+.postContent {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* src/views/components/StoryHighlights/StoryHighlights.module.css */
+
+/* ... (Giữ nguyên các styles hiện có của StoryHighlights và New Highlight Modal) ... */
+
+/* Styles cho Modal "More Options" */
+.more-options-modal {
+  display: flex;
+  flex-direction: column;
+  width: 100%; /* Đảm bảo lấp đầy chiều rộng của CenteredModal */
+  /* CenteredModal có padding 20px, nếu muốn modal này khít hơn, bạn có thể chỉnh padding của CenteredModal hoặc thêm negative margin ở đây */
+}

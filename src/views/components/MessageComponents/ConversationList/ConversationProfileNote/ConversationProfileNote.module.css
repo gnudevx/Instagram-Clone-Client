@@ -1,0 +1,51 @@
+.conversation-profile-note {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 12px 0 8px;
+    height: 140px;
+    position: relative;
+    background-color: white;
+}
+
+.conversation-profile-note__tooltip {
+    position: absolute;
+    top: 4px;
+    left: 50%;
+    transform: translateX(-50%) translateY(-100%);
+    background: #444;
+    color: white;
+    padding: 4px 6px;
+    font-size: 12px;
+    border-radius: 6px;
+}
+
+.conversation-profile-note__avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-top: 10px;
+}
+
+.conversation-profile-note__note {
+    font-size: 13px;
+    margin-top: 4px;
+    color: #444;
+}
+
+.conversation-profile-note_avtContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* label căn giữa avatar */
+    padding-left: 20px;
+    padding-top: 20px;
+}
+
+.conversation-profile-note_lable {
+    font-size: 13px;
+    margin-top: 4px;
+    color: #b6aeae;
+}

@@ -1,0 +1,64 @@
+.chat-window__header {
+    display: flex;
+    flex-shrink: 0;
+    flex-direction: row;
+    /* ✅ fix */
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding: 12px 16px;
+    height: 70px;
+    width: 100%;
+    padding: 8px 16px;
+    /* Giảm padding top xuống để header sát hơn */
+    height: 64px;
+    /* Có thể giảm nhẹ chiều cao */
+    width: 100%;
+    box-sizing: border-box;
+
+}
+
+
+
+.chat-window__header-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.user-info {
+    margin-top: 0;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.username {
+    font-weight: 600;
+    color: #000;
+}
+
+.status {
+    font-size: 12px;
+    color: gray;
+}
+
+.chat-window__header-actions {
+    color: #000;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.chat-window__header-actions {
+    display: flex;
+    gap: 12px;
+}

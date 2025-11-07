@@ -1,0 +1,152 @@
+/* Modal Overlay - Background */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10000;
+}
+
+/* Modal Container */
+.modal {
+  background-color: #fff;
+  border-radius: 20px;
+  width: 40%;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Modal Header */
+/* Modal Header */
+.modalHeader {
+  display: flex;
+  justify-content: center; /* Center the text horizontally */
+  align-items: center;
+  margin-bottom: 20px;
+  position: relative;
+  width: 100%;
+}
+
+/* Modal Header Title */
+.modalHeader h3 {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0;
+  text-align: center; /* Center the text */
+  flex-grow: 1; /* Ensures the title takes up available space */
+}
+
+/* Close Button */
+.closeButton {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  position: absolute;
+  left: 10px; /* Align close button to the right */
+}
+
+
+/* Search Section */
+.searchSection {
+  margin-bottom: 20px;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+/* Share Options */
+.shareOptions {
+  display: flex;
+  flex-direction: row; /* Arrange icons horizontally */
+  justify-content: space-between; /* Distribute space between icons */
+  gap: 15px; /* Space between each icon */
+  margin-bottom: 20px;
+}
+
+/* Share Option */
+.shareOption {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  border: none;
+}
+
+.shareOption:hover {
+  background-color: #f0f0f0;
+}
+
+.icon {
+  font-size: 24px;
+  margin-right: 8px; /* Space between icon and label */
+}
+
+.shareOption span {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+
+/* Optional: Add a border between options */
+.shareOption:not(:last-child) {
+  border-bottom: 1px solid #ddd;
+}
+/* User List Section */
+.userList {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Creates 4 columns */
+  gap: 10px; /* Space between users */
+  margin-bottom: 20px;
+  justify-items: center; /* Center the user items horizontally */
+}
+
+/* User Item */
+.userItem {
+  display: flex;
+  flex-direction: column; /* Keep avatar and name vertically stacked */
+  align-items: center; /* Center items */
+  justify-content: center;
+  padding: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  border-radius: 8px;
+  background-color: #fff; /* Optional: Background color for user item */
+}
+
+.userItem:hover {
+  background-color: #f0f0f0;
+}
+
+.avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: white;
+  padding: 1px;
+  object-fit: cover;
+}
+
+.userItem span {
+  font-size: 12px;
+  font-weight: 500;
+  text-align: center;
+  white-space: nowrap; /* Prevent text from wrapping */
+  overflow: hidden;
+  text-overflow: ellipsis; /* Adds ellipsis when the name is too long */
+}

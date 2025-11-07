@@ -1,0 +1,229 @@
+.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reelCard {
+  position: relative;
+  width: 400px;
+  aspect-ratio: 9 / 16;
+  background-color: black;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto;
+}
+
+.reelVideo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  /* Giữ nguyên tỉ lệ gốc, fit vào khung */
+  background-color: black;
+  /* đề phòng nếu video transparent */
+  z-index: 0;
+}
+
+.nameCaptionWrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+}
+
+
+.reelOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.userInfo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.reelHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.userRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.username {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.caption {
+  font-size: 14px;
+  opacity: 0.9;
+  margin: 0;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+.reelCardWrapper {
+  position: relative; /* để dùng absolute với .reelIcons */
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.reelIcons {
+  position: absolute;
+  top: 50%;
+  left: 100%; /* ngay sát bên phải của ReelCard */
+  transform: translateY(-10%) translateX(40px); /* cách ra ngoài 20px */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  font-size: 22px;
+  z-index: 10; /* nổi trên video */
+}
+
+.reelCard {
+  position: relative;
+  width: 400px;
+  aspect-ratio: 9 / 16;
+  background-color: black;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+}
+
+.usernameFollowWrapper {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+}
+
+
+.dot {
+  font-weight: normal;
+  opacity: 0.6;
+  margin: 0 4px;
+}
+
+.followButton {
+  background: transparent;
+  border: 0.6px solid white;
+  padding: 1px 6px;
+  color: white;
+  border-radius: 16px;
+  font-size: 12px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+
+.following {
+  background-color: white;
+  color: black;
+  border: 1px solid white;
+}
+
+
+.musicInfo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.reelIcons {
+  position: absolute;
+  bottom: 140px;
+  /* nâng cao hơn một chút */
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  /* khoảng cách icon */
+  font-size: 22px;
+  /* đồng bộ kích thước */
+}
+
+.iconGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 14px;
+  padding: 2px;
+}
+
+.icon {
+  font-size: 27px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.bookmarked {
+  color: rgb(243, 208, 13);
+  fill: rgb(243, 208, 13);
+  stroke: rgb(243, 208, 13);
+}
+
+.icon:hover {
+  transform: scale(1.2);
+}
+
+.volumeButton {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.followButton {
+  margin-left: auto;
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 16px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.liked {
+  color: red;
+  fill: red;
+  stroke: red;
+}
+
+body {
+  overflow-y: hidden;
+}
+
+.following {
+  background-color: white;
+  color: black;
+  border: 1px solid white;
+}

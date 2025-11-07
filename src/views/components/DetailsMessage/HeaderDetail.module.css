@@ -1,0 +1,19 @@
+.HeaderDetail__header {
+    display: flex;
+    flex-shrink: 0;
+    flex-direction: row;
+    border-bottom: 1px solid #ddd;
+    padding: 12px 16px;
+    height: 70px;
+    width: 100%;
+    padding: 8px 16px;
+    height: 64px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #000;
+}

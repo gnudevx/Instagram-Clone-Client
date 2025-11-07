@@ -1,0 +1,30 @@
+.more-options-modal {
+  display: flex;
+  flex-direction: column;
+  width: 100%; /* Đảm bảo lấp đầy chiều rộng của CenteredModal */
+  /* CenteredModal có padding 20px, nếu muốn modal này khít hơn, bạn có thể chỉnh padding của CenteredModal hoặc thêm negative margin ở đây */
+}
+
+.more-option-item {
+  background: none;
+  border: none;
+  width: 100%;
+  padding: 12px 16px; /* Padding cho mỗi mục */
+  text-align: center; /* Căn trái text */
+  font-size: 14px;
+  color: #262626; /* Màu chữ mặc định */
+  cursor: pointer;
+  outline: none; /* Bỏ outline khi focus */
+  transition: background-color 0.1s ease; /* Hiệu ứng hover */
+  border-bottom: 1px solid #dbdbdb;
+}
+
+.more-option-item:hover {
+  background-color: #f2f2f2; /* Màu nền khi hover */
+}
+
+/* Style cho text màu đỏ (Log Out) */
+.more-option-item--red {
+  color: #ed4956; /* Màu đỏ của Instagram */
+  font-weight: 600; /* In đậm hơn */
+}

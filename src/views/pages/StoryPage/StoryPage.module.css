@@ -1,0 +1,362 @@
+.pageBackground {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.storyWrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 42px;
+  height: 100vh;
+  width: 100vw;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  position: relative;  
+  padding-left: calc(50vw - (100vh * 9 / 16 / 2) - 10px);
+  padding-right: calc(50vw - (100vh * 9 / 16 / 2) - 10px);
+}
+
+.storyWrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.storyWrapper > div {
+  flex-shrink: 0;
+  scroll-snap-align: center;
+  position: relative;
+}
+
+/* Story chính với hiệu ứng transition mượt mà */
+.storyBox {
+  position: relative;
+  width: calc(100vh * 9 / 16);
+  max-width: 400px;
+  height: 100vh;
+  max-height: 844px;
+  background-color: black;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  /* Thêm transform origin cho scale animation */
+  transform-origin: center center;
+  /* Base transform để chuẩn bị cho animation */
+  transform: scale(1) translateX(0);
+  opacity: 1;
+}
+
+/* Story preview với transition */
+.storyPreview {
+  width: calc((100vh * 9 / 16) * 0.6);
+  max-width: 240px;
+  height: calc(100vh * 0.6);
+  max-height: 506px;
+  background-color: #1a1a1a;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  opacity: 0.7;
+  transform: scale(0.9);
+}
+
+.storyPreview:hover {
+  transform: scale(0.95);
+  opacity: 0.9;
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.1);
+}
+
+.storyPreview::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.2);
+  transition: opacity 0.3s ease;
+}
+
+.storyPreview:hover::after {
+  opacity: 0;
+}
+
+/* Enhanced slide animations với smooth easing */
+
+/* Slide từ phải sang (next user) */
+
+
+.slideNext {
+  animation: slideFromRight 0.2s ease-out forwards;
+}
+
+.slidePrev {
+  animation: slideFromLeft 0.2s ease-out forwards;
+}
+
+/* Keyframes mới mượt hơn */
+/* Slide + scale up mượt */
+@keyframes slideScaleFromRight {
+  0% {
+    transform: translateX(120px) scale(0.85);
+    opacity: 0;
+    filter: blur(4px);
+  }
+  60% {
+    transform: translateX(0) scale(1.02); /* scale lên hơn 1 chút khi vừa vào */
+    opacity: 1;
+    filter: blur(0);
+  }
+  100% {
+    transform: translateX(0) scale(1); /* trở lại kích thước bình thường */
+    opacity: 1;
+  }
+}
+
+@keyframes slideScaleFromLeft {
+  0% {
+    transform: translateX(-120px) scale(0.85);
+    opacity: 0;
+    filter: blur(4px);
+  }
+  60% {
+    transform: translateX(0) scale(1.02);
+    opacity: 1;
+    filter: blur(0);
+  }
+  100% {
+    transform: translateX(0) scale(1);
+    opacity: 1;
+  }
+}
+
+.slideNextUser {
+  animation: slideScaleFromRight 0.6s ease-in-out forwards;
+}
+
+.slidePrevUser {
+  animation: slideScaleFromLeft 0.6s ease-in-out forwards;
+}
+
+
+/* Keyframes cho media transitions (nhẹ hơn) */
+@keyframes slideFromRight {
+  0% {
+    transform: translateX(40px) scale(0.95);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateX(0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes slideFromLeft {
+  0% {
+    transform: translateX(-40px) scale(0.95);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateX(0) scale(1);
+    opacity: 1;
+  }
+}
+
+/* Thêm hiệu ứng fade và scale cho story loading */
+.storyBox {
+  animation: fadeScaleIn 0.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes fadeScaleIn {
+  0% {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Progress bar styling */
+.progressBar {
+  display: flex;
+  gap: 5px;
+  padding: 10px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+}
+
+.progressSegment {
+  flex: 1;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.3);
+  overflow: hidden;
+  position: relative;
+  border-radius: 1px;
+}
+
+.fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background: white;
+  width: 0%;
+  transition: width 0.1s ease;
+}
+
+.filled {
+  width: 100% !important;
+}
+
+.outsideCloseBtn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: rgba(0, 0, 0, 0.6);
+  border: none;
+  color: white;
+  font-size: 22px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 100;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  backdrop-filter: blur(10px);
+}
+
+.outsideCloseBtn:hover {
+  background: rgba(0, 0, 0, 0.8);
+  transform: scale(1.1);
+}
+
+.prevBtn,
+.nextBtn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(131, 121, 121, 0.6);
+  border: none;
+  color: white;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 20;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  backdrop-filter: blur(10px);
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.prevBtn:hover,
+.nextBtn:hover {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.prevBtn {
+  left: -40px;
+}
+
+.nextBtn {
+  right: -40px;
+}
+
+/* Responsive cho mobile */
+@media (max-width: 768px) {
+  .storyBox {
+    width: calc(100vw - 40px);
+    max-width: none;
+    height: calc(100vh - 40px);
+    max-height: none;
+  }
+  
+  .storyPreview {
+    width: calc((100vw - 40px) * 0.6);
+    max-width: none;
+    height: calc((100vh - 40px) * 0.6);
+    max-height: none;
+  }
+  
+  .storyWrapper {
+    padding-left: calc(50vw - (100vw - 40px) / 2);
+    padding-right: calc(50vw - (100vw - 40px) / 2);
+  }
+  
+  /* Giảm intensity của animation trên mobile */
+  @keyframes slideScaleFromRight {
+    0% {
+      transform: translateX(60px) scale(0.85);
+      opacity: 0;
+    }
+    100% {
+      transform: translateX(0) scale(1);
+      opacity: 1;
+    }
+  }
+
+  @keyframes slideScaleFromLeft {
+    0% {
+      transform: translateX(-60px) scale(0.85);
+      opacity: 0;
+    }
+    100% {
+      transform: translateX(0) scale(1);
+      opacity: 1;
+    }
+  }
+}
+
+/* Loading state */
+.storyLoading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 18px;
+}
+
+.storyLoading::after {
+  content: '';
+  width: 20px;
+  height: 20px;
+  border: 2px solid #fff;
+  border-top: 2px solid transparent;
+  border-radius: 50%;
+  margin-left: 10px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Thêm hiệu ứng cho việc transition giữa các story preview */
+.storyWrapper > div {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Smooth transition cho scroll */
+.storyWrapper {
+  scroll-behavior: smooth;
+}

@@ -1,0 +1,204 @@
+.modalContainer {
+  position: fixed;
+  right: 100px;
+  top: 50%;
+  transform: translateY(-70%) translateX(20%);
+  width: 300px;
+  max-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  height: 50vh;
+  background: #fff;
+  border: 1px solid #ddd;  
+  border-radius: 12px;         
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); 
+  z-index: 100000;
+}
+
+
+.modalContent {
+  flex: 1;
+  padding: 16px 18px;
+  overflow-y: auto;
+  padding: 0 18px 80px; 
+  height: 50vh; 
+  overflow-y: auto;
+}
+
+.inputAvatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.closeButton {
+  position: absolute;
+  top: 12px;
+  left: 18px;
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  z-index: 3;
+}
+
+.commentHeader {
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  background: #fff;
+  z-index: 2;
+  padding: 12px 0;
+
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+}
+.commentHeaderLine {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.commentUsername {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.commentTime {
+  font-size: 12px;
+  color: #666;
+}
+
+.commentText {
+  font-size: 14px;
+  margin: 2px 0;
+}
+
+.commentMeta {
+  font-size: 12px;
+  color: #666;
+  margin-top: 2px;
+}
+.replyLink {
+  cursor: pointer;
+  color: #666;
+}
+
+.replyLink:hover {
+  text-decoration: underline;
+  color: #000;
+}
+
+
+.commentList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.commentItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  position: relative;
+}
+
+.commentAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.commentBody {
+  flex: 1;
+}
+
+.commentUsername {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.commentText {
+  font-size: 14px;
+  margin-top: 2px;
+}
+
+.commentMeta {
+  font-size: 12px;
+  color: #666;
+  margin-top: 4px;
+}
+
+.commentLikeIcon {
+  font-size: 16px;
+  color: #999;
+  cursor: pointer;
+  margin-left: 8px;
+  margin-top: 4px;
+}
+.liked {
+  color: red;
+  fill: red;
+  stroke: red;
+}
+
+.commentInputContainer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 12px 16px;
+  background-color: white;
+  border-top: 1px solid #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.commentInputBox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #f0f2f5;
+  padding: 6px 12px;
+  border-radius: 24px;
+  width: 100%;
+  max-width: 320px;
+  border: 1px solid #ccc;
+}
+
+.commentInput {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background-color: #f0f2f5;
+}
+
+.emojiIcon {
+  font-size: 18px;
+  color: #666;
+  cursor: pointer;
+}
+/* Tùy chỉnh thanh cuộn cho Webkit (Chrome, Edge, Safari) */
+.modalContent::-webkit-scrollbar {
+  width: 6px; /* Thanh cuộn sẽ mỏng */
+}
+
+.modalContent::-webkit-scrollbar-track {
+  background: transparent; /* Nền rãnh trong suốt */
+}
+
+.modalContent::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.3); /* Màu thanh cuộn */
+  border-radius: 4px;
+}
+
+.modalContent::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(0, 0, 0, 0.5); /* Màu khi hover */
+}

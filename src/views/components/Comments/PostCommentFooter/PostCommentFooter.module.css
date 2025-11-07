@@ -1,0 +1,39 @@
+.footerSection {
+  padding: 12px 16px;
+  width: 500px;
+  border-top: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.iconRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.footerIcon {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.footerIcon.liked {
+  color: red;
+  fill: red;
+}
+
+.footerIcon.bookmarked {
+  color: gold;
+  fill: gold;
+}
+
+.spacer {
+  flex-grow: 1;
+}
+
+.timeText {
+  font-size: 12px;
+  color: gray;
+}

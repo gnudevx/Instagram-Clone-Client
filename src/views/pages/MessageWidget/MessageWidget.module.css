@@ -1,0 +1,92 @@
+.message-widget {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.message-widget__button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #262626;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 25px;
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    min-width: 150px;
+    height: 56px;
+    width: 251px;
+    gap: 10px;
+}
+
+.message-widget__avatars {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+}
+
+.message-widget__avatar {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 2px solid #000;
+    margin-left: -8px;
+    object-fit: cover;
+}
+
+.avatar-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.tooltip {
+    position: absolute;
+    bottom: calc(100% + 12px);
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #333;
+    color: white;
+    padding: 8px 10px;
+    border-radius: 8px;
+    font-size: 13px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease;
+    z-index: 9999;
+
+    max-width: 180px;
+    /* Giới hạn chiều rộng hợp lý */
+    min-width: 100px;
+    /* Không quá nhỏ */
+    word-break: break-word;
+    /* Ngắt từ khi quá dài */
+    overflow-wrap: break-word;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.4;
+
+    box-sizing: border-box;
+}
+
+/* Mũi tên nhỏ */
+.tooltip::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    /* ngay phía dưới tooltip */
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 5px;
+    border-style: solid;
+    border-color: #333 transparent transparent transparent;
+}
+
+.avatar-wrapper:hover .tooltip {
+    opacity: 1;
+    visibility: visible;
+}

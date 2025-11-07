@@ -1,0 +1,34 @@
+.dropdown {
+    position: absolute;
+    top: -200px;
+    /* hoặc top: 100% nếu muốn hiện dưới */
+    right: 0;
+    /* canh về bên phải để tránh tràn */
+    z-index: 999;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+    padding: 8px;
+    width: 220px;
+    max-width: 90vw;
+    max-height: 320px;
+    overflow-y: auto;
+}
+
+.stickerGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.sticker {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.sticker:hover {
+    transform: scale(1.1);
+}
